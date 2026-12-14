@@ -3,11 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="vendor/phosphor/style.css" rel="stylesheet" type="text/css" />
     <link href="style.css" rel="stylesheet" type="text/css" />
     <title>Lee's Shoe & Luggage Repair</title>
   </head>
 
   <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
     <nav class="navbar">
       <div class="navbar-inner">
 
@@ -38,7 +41,7 @@
       </div>
     </nav>
 
-    <main>
+    <main id="main">
       <section class="hero-section" id="hero">
         <div class="hero-content">
           <p class="hero-eyebrow">Family Owned • Est. 1994</p>
@@ -289,6 +292,7 @@
         </div>
 
         <div class="gallery-grid" id="gallery-grid"></div>
+        <p id="gallery-status" class="visually-hidden" aria-live="polite"></p>
       </section>
 
       <section class="reviews-section" id="reviews">
@@ -443,6 +447,9 @@
               Tell us what you need repaired and we'll help you determine the
               next step.
             </p>
+            <p class="form-required-note">
+              All fields are required unless marked optional.
+            </p>
 
             <div class="form-grid">
               <div class="form-field">
@@ -457,7 +464,9 @@
               </div>
 
               <div class="form-field">
-                <label for="quote-phone"> Phone </label>
+                <label for="quote-phone">
+                  Phone <span class="optional">(optional)</span>
+                </label>
                 <input
                   type="tel"
                   id="quote-phone"
@@ -498,7 +507,7 @@
                   name="description"
                   id="quote-description"
                   rows="6"
-                  placeholder="Tell us abot the item and what needs to be repaired..."
+                  placeholder="Tell us about the item and what needs to be repaired..."
                   required
                 ></textarea>
               </div>
@@ -525,7 +534,6 @@
               loading="lazy"
               referrerpolicy="no-referrer-when-downgrade"
             ></iframe>
-          </div>
         </div>
       </section>
     </main>
@@ -580,6 +588,5 @@
     </footer>
 
     <script type="module" src="index.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2"></script>
   </body>
 </html>

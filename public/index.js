@@ -68,6 +68,7 @@ const galleryItems = [
 ]
 
 const galleryGrid = document.querySelector("#gallery-grid");
+const galleryStatus = document.querySelector("#gallery-status");
 const filterButtons = document.querySelectorAll(".gallery-filter");
 
 function renderGallery(items) {
@@ -119,6 +120,9 @@ filterButtons.forEach((button) => {
 
         button.classList.add("active");
         button.setAttribute("aria-pressed", "true");
+
+        galleryStatus.textContent =
+            `Showing ${filteredItems.length} of ${galleryItems.length} repairs`;
     });
 });
 
@@ -181,6 +185,7 @@ function renderReviews(items) {
 
                     <div
                         class="review-stars"
+                        role="img"
                         aria-label="${review.rating} out of 5 stars"
                     >
                         ${stars}
